@@ -65,8 +65,8 @@
     "abi_check": "all-stock-exports",
     "distribution_status": "experimental",
     "kernel_runs": {
-      "coloros": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073437213",
-      "oxygenos": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073439805"
+      "coloros": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073437213",
+      "oxygenos": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073439805"
     }
   },
   "vendor": {

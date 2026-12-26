@@ -8,7 +8,7 @@ import shlex
 import shutil
 import subprocess
 from kernel_release import SUFFIX, branded_release
-from resukisu_source import resolve as resolve_resukisu
+from resukisu_source import resolve as resolve_resukisu, resolve_nova
 from toolchain import configure, configure_legacy_linker
 from prepare_protocol import prepare
 from module_trust import install as install_module_trust, verify_embedded
@@ -30,11 +30,15 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
     if os.name != "posix":
         raise RuntimeError("Build on Linux (GitHub Actions or WSL)")
     data = device(name)
-    data["resukisu"], resukisu_selection = resolve_resukisu(data["resukisu"])
-    print("Latest ReSukiSU:", data["resukisu"]["repository"], data["resukisu"]["commit"], flush=True)
+    variant = os.environ.get("ROOT_VARIANT", "bakasu")
+    if variant not in ("bakasu", "nova"):
+        raise ValueError("Unknown root variant")
+    nova = variant == "nova"
+    data["resukisu"], resukisu_selection = resolve_nova() if nova else resolve_resukisu(data["resukisu"])
+    print("Selected upstream:", data["resukisu"]["repository"], data["resukisu"]["commit"], flush=True)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-            summary.write("Latest ReSukiSU: [" + data["resukisu"]["commit"] + "](https://github.com/" + data["resukisu"]["repository"] + "/commit/" + data["resukisu"]["commit"] + ")\n\n")
+            summary.write("Selected upstream: [" + data["resukisu"]["commit"] + "](https://github.com/" + data["resukisu"]["repository"] + "/commit/" + data["resukisu"]["commit"] + ")\n\n")
     firmware = data["firmware"][rom]
     compiler_lock = configure(data["platform"])
     stock_config = config is None
@@ -79,8 +83,11 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
         else:
             shutil.copyfile(item, target)
     patch = ROOT / "patches" / (PATCHES[name] + ".patch")
-    run("git", "apply", "--check", patch, cwd=source)
-    run("git", "apply", patch, cwd=source)
+    if nova:
+        patch = ROOT / "configs/nova.config"
+    else:
+        run("git", "apply", "--check", patch, cwd=source)
+        run("git", "apply", patch, cwd=source)
     compat_patch = ROOT / "patches" / ("compat-" + data["platform"] + ".patch")
     if compat_patch.exists():
         run("git", "apply", "--check", compat_patch, cwd=source)
@@ -169,7 +176,7 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
                 translations[key] = key.replace("CONFIG_OPPO_", "CONFIG_OPLUS_", 1)
                 with (output / ".config").open("a") as stream:
                     stream.write(translations[key] + "=" + value + "\n")
-    fragment = (ROOT / "configs/resukisu.config").read_text(encoding="utf-8")
+    fragment = (patch if nova else ROOT / "configs/resukisu.config").read_text(encoding="utf-8")
     with (output / ".config").open("a", encoding="utf-8") as stream:
         stream.write("\n" + fragment)
         if module_trust:
@@ -189,7 +196,8 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
                 raise RuntimeError("Kconfig changed stock option: " + new)
         if "CONFIG_TOUCHPANEL_NT_PEN_SUPPORT=y" in final_config.splitlines():
             raise RuntimeError("Unexpected non-stock stylus support enabled")
-    for required in ("CONFIG_KSU=y", "CONFIG_KSU_MANUAL_HOOK=y", "CONFIG_KALLSYMS_ALL=y", "CONFIG_MODVERSIONS=y"):
+    hook = "CONFIG_KSU_TAMPER_SYSCALL_TABLE=y" if nova else "CONFIG_KSU_MANUAL_HOOK=y"
+    for required in ("CONFIG_KSU=y", hook, "CONFIG_KALLSYMS_ALL=y", "CONFIG_MODVERSIONS=y"):
         if required not in final_config.splitlines():
             raise RuntimeError("Kconfig dropped required option: " + required)
     if data["platform"] == "sm8150" and diagnostics_only:
@@ -290,7 +298,7 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
             ("run_attempt", "GITHUB_RUN_ATTEMPT"), ("ref", "GITHUB_REF"),
             ("commit", "GITHUB_SHA"))}
         actions["url"] = "https://github.com/" + actions["repository"] + "/actions/runs/" + actions["run_id"]
-    save(dest / "build.json", {"device": name, "os": rom, "firmware": firmware["build_id"], "kernel_release": actual_release, "stock_kernel_release": stock_release, "kernel_release_suffix": SUFFIX, "kernel": data["kernel"], "resukisu": data["resukisu"], "resukisu_selection": resukisu_selection,
+    save(dest / "build.json", {"variant": variant, "device": name, "os": rom, "firmware": firmware["build_id"], "kernel_release": actual_release, "stock_kernel_release": stock_release, "kernel_release_suffix": SUFFIX, "kernel": data["kernel"], "resukisu": data["resukisu"], "resukisu_selection": resukisu_selection,
         "compat_patch_sha256": sha256(compat_patch) if compat_patch.exists() else None, "stock_abi_header_sha256": sha256(stock_abi_header) if stock_abi_header else None, "vendor_patch_sha256": sha256(vendor_patch) if vendor_patch.exists() else None, "vendor": data["vendor"], "patch_sha256": sha256(patch), "image_sha256": sha256(image), "compiler": compiler, "compiler_lock": compiler_lock, "stock_protocol": protocol, "linker": subprocess.check_output([linker, "--version"], text=True).splitlines()[0], "native_features": native_features,
         "module_trust": module_trust, "config_sha256": sha256(output / ".config"), "stock_config_supplied": stock_config, "config_translations": translations,
         "linker_lock": linker_lock, "github_actions": actions, "compile_verified": True, "device_verified": False})
