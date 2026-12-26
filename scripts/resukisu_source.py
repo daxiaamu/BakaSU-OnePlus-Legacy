@@ -49,6 +49,8 @@ def resolve(source):
 def validate_manifest(manifest, source):
     actual = manifest.get("resukisu")
     selection = manifest.get("resukisu_selection")
+    if manifest.get("variant", "bakasu") not in ("bakasu", "nova"):
+        raise ValueError("Unknown root variant")
     if manifest.get("variant") == "nova":
         if (not isinstance(actual, dict) or not SHA.fullmatch(str(actual.get("commit")))
                 or actual.get("repository") != NOVA_REPO or actual.get("hook") != "builtin-new"
