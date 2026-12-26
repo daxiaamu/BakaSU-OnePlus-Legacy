@@ -1,8 +1,8 @@
-# ReSukiSU-OnePlus-Legacy
+# BakaSU OnePlus Legacy
 
-下载：[v0.4.0 · 7 系列实验版](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.4.0)，包含一加 7、7 Pro、7T、7T Pro 的 8 个系统包、官方管理器 APK 和 SHA-256 校验表。
+下载：[v0.4.0 · 7 系列实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.4.0)，包含一加 7、7 Pro、7T、7T Pro 的 8 个系统包、官方管理器 APK 和 SHA-256 校验表。
 
-一加 8 / 8 Pro / 8T / 9R / 9 / 9 Pro / 9RT 的 14 个系统包继续使用 [v0.3.0 实验版](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.3.0)。
+一加 8 / 8 Pro / 8T / 9R / 9 / 9 Pro / 9RT 的 14 个系统包继续使用 [v0.3.0 实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.3.0)。
 
 为一加 7、7 Pro、7T、7T Pro、8、8 Pro、8T、9R、9、9 Pro、9RT 集成 ReSukiSU，产物为 **boot.img**。项目面向 non-GKI / 早期 GKI 1.0 平台，使用各机型官方源码和对应末版系统的原厂 boot，不能套用通用 GKI 2.0 镜像。
 
@@ -10,7 +10,7 @@
 
 ReSukiSU 上游已迁移至 [Baka-SU/BakaSU](https://github.com/Baka-SU/BakaSU)，v0.4.0 管理器为 v4.2.0-rc3（35259），v0.3.0 为 v4.2.0-rc3（35237）。随包管理器来自同一提交的官方 Actions，包名仍为 `com.resukisu.resukisu`。继续使用 Manual Hook，未集成 SUSFS。
 
-9R ColorOS 的临时启动实测属于旧版 [v0.1.0-r2](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.1.0-r2)，不能作为后续版本已验证的依据。
+9R ColorOS 的临时启动实测属于旧版 [v0.1.0-r2](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.1.0-r2)，不能作为后续版本已验证的依据。
 
 | 机型 | 独立分支 | ColorOS | OxygenOS |
 | --- | --- | --- | --- |

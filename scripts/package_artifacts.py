@@ -25,7 +25,7 @@ def main(names=None):
     summary=[];sums=[]
     for label,name,rom,fw,layout,folder,m in rows:
      archive=archives/(name+'-'+folder.name+'.zip')
-     note=(label+' / '+rom+' / '+fw+'\nLayout: '+layout+'\nExperimental: see build.json for the exact on-device validation scope.\nSource: https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/tree/'+name+'\nOnly the kernel was replaced in this exact stock boot image.\nSee build.json for source pins and ABI-check scope.\n')
+     note=(label+' / '+rom+' / '+fw+'\nLayout: '+layout+'\nExperimental: see build.json for the exact on-device validation scope.\nSource: https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/tree/'+name+'\nOnly the kernel was replaced in this exact stock boot image.\nSee build.json for source pins and ABI-check scope.\n')
      if not archive.exists():
       with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
        for file in ['boot.img','build.json','SHA256SUMS']:z.write(folder/file,file)

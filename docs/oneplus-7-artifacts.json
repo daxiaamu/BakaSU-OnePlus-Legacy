@@ -1,17 +1,17 @@
 {
   "status": "v0.4.0 experimental: eight SM8150 boot images; statically verified, not tested on device.",
-  "artifact_location": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.4.0",
+  "artifact_location": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.4.0",
   "kernel_builds": {
     "oneplus-7": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304119134",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304119134",
         "recipe_commit": "562c8a236d4c5a00de955a4412c4ab6170fd0cc2",
         "run_attempt": "1",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304126278",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304126278",
         "recipe_commit": "562c8a236d4c5a00de955a4412c4ab6170fd0cc2",
         "run_attempt": "1",
         "status": "completed",
@@ -20,14 +20,14 @@
     },
     "oneplus-7-pro": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304134999",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304134999",
         "recipe_commit": "209fd212a95a2870c518102bfd0f1b23fa3a99b2",
         "run_attempt": "1",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304142149",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304142149",
         "recipe_commit": "209fd212a95a2870c518102bfd0f1b23fa3a99b2",
         "run_attempt": "1",
         "status": "completed",
@@ -36,14 +36,14 @@
     },
     "oneplus-7t": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304151262",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304151262",
         "recipe_commit": "87427a5b666b67cf3f9211944816fc202e26c2cc",
         "run_attempt": "2",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304158631",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304158631",
         "recipe_commit": "87427a5b666b67cf3f9211944816fc202e26c2cc",
         "run_attempt": "1",
         "status": "completed",
@@ -52,14 +52,14 @@
     },
     "oneplus-7t-pro": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304168702",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304168702",
         "recipe_commit": "29e788060d3d41b4f33c1af49c63b319f2dff9ff",
         "run_attempt": "1",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304178581",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304178581",
         "recipe_commit": "29e788060d3d41b4f33c1af49c63b319f2dff9ff",
         "run_attempt": "1",
         "status": "completed",

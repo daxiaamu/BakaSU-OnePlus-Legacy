@@ -80,8 +80,8 @@
     "failure_stage": "Original r1 failure resolved by restoring stock module signing trust; r2 ColorOS temporary boot verified",
     "module_signature_fix": "r2: stock trust preserved and all 41 original modules verified per OS",
     "kernel_runs": {
-      "coloros": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073431542",
-      "oxygenos": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073434377"
+      "coloros": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073431542",
+      "oxygenos": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073434377"
     },
     "boot_failure_resolved": true,
     "historical_validation_records": [
