@@ -1,16 +1,16 @@
-# ReSukiSU-OnePlus-Legacy
+# BakaSU OnePlus Legacy
 
-下载：[v0.4.0 · 7 系列实验版](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.4.0)，包含一加 7、7 Pro、7T、7T Pro 的 8 个系统包、官方管理器 APK 和 SHA-256 校验表。
+下载：[v0.4.0 · 7 系列实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.4.0)，包含一加 7、7 Pro、7T、7T Pro 的 8 个系统包、官方管理器 APK 和 SHA-256 校验表。
 
-一加 8 / 8 Pro / 8T / 9R / 9 / 9 Pro / 9RT 的 14 个系统包继续使用 [v0.3.0 实验版](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.3.0)。
+一加 8 / 8 Pro / 8T / 9R / 9 / 9 Pro / 9RT 的 14 个系统包继续使用 [v0.3.0 实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.3.0)。
 
-为一加 7、7 Pro、7T、7T Pro、8、8 Pro、8T、9R、9、9 Pro、9RT 集成 ReSukiSU，产物为 **boot.img**。项目面向 non-GKI / 早期 GKI 1.0 平台，使用各机型官方源码和对应末版系统的原厂 boot，不能套用通用 GKI 2.0 镜像。
+为一加 7、7 Pro、7T、7T Pro、8、8 Pro、8T、9R、9、9 Pro、9RT 提供 BakaSU 和 SukiSU-Nova 两种构建选项，产物为 **boot.img**。项目面向 non-GKI / 早期 GKI 1.0 平台，使用各机型官方源码和对应末版系统的原厂 boot，不能套用通用 GKI 2.0 镜像。
 
 **v0.3.0 的 14 份镜像均由 GitHub Actions 构建，已完成静态兼容检查和封装复查，尚未真机验证。** v0.3.0 使用上游提交 `39faf94a2d4a40d48093398bafcde649916edbc1`，保留 `daxiaamu` 后缀、S3908 单击手势修复和原厂模块签名信任。ColorOS 为主，OxygenOS 为辅，请严格匹配下表的完整系统版本。
 
 ReSukiSU 上游已迁移至 [Baka-SU/BakaSU](https://github.com/Baka-SU/BakaSU)，v0.4.0 管理器为 v4.2.0-rc3（35259），v0.3.0 为 v4.2.0-rc3（35237）。随包管理器来自同一提交的官方 Actions，包名仍为 `com.resukisu.resukisu`。继续使用 Manual Hook，未集成 SUSFS。
 
-9R ColorOS 的临时启动实测属于旧版 [v0.1.0-r2](https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.1.0-r2)，不能作为后续版本已验证的依据。
+9R ColorOS 的临时启动实测属于旧版 [v0.1.0-r2](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.1.0-r2)，不能作为后续版本已验证的依据。
 
 | 机型 | 独立分支 | ColorOS | OxygenOS |
 | --- | --- | --- | --- |
@@ -53,15 +53,15 @@ S3908 息屏单击手势修复已收录于 v0.2.0，范围与验证说明见 [�
 
 ## 分支和构建
 
-`main` 维护共用脚本与所有机型配置。机型分支的 `device.json` 选择构建目标；GitHub Actions 拒绝分支与机型不一致的请求。7 / 7 Pro / 7T / 7T Pro 使用 4.14.180，8 系列 / 9R 使用 4.19.157，9 / 9 Pro / 9RT 使用 5.4.254。上游源码、ReSukiSU、补丁与工具链均记录版本或校验和。
+`main` 维护共用脚本与所有机型配置。机型分支的 `device.json` 选择构建目标；GitHub Actions 拒绝分支与机型不一致的请求。7 / 7 Pro / 7T / 7T Pro 使用 4.14.180，8 系列 / 9R 使用 4.19.157，9 / 9 Pro / 9RT 使用 5.4.254。上游源码、Root 方案、补丁与工具链均记录版本或校验和。
 
-在 GitHub 的 **Actions → Build latest ReSukiSU → Run workflow** 中，选择对应机型分支和 ColorOS / OxygenOS，即可手动构建。每次构建都使用 **ReSukiSU 官方默认分支的最新提交**：先解析 HEAD 的完整 SHA，再按该 SHA 检出编译。若解析失败，构建会报错。
+在 **Actions → Build BakaSU or SukiSU-Nova → Run workflow** 选择机型分支、系统和 `variant`。默认 `bakasu` 跟随 BakaSU 默认分支，`nova` 跟随 [SukiSU-Nova 的 builtin-new 分支](https://github.com/SukiSU-Nova/SukiSU-Nova/tree/builtin-new)。每次构建解析最新提交并记录完整 SHA。Nova 为实验选项，需使用官方 Nova 管理器。现有 v0.3.0 和 v0.4.0 下载包均为 BakaSU 系列，其他机型的 Nova 兼容性仍待逐一验证。
 
 新构建的内核版本在原厂版本字符串后追加 `-daxiaamu`，例如 `4.19.157-perf+-daxiaamu`。Actions 摘要和 `build.json` 会记录完整版本；原厂模块的 CRC 和签名检查仍然保留。
 
 工作流摘要和产物 `build.json` 记录实际提交。最新源码构建需重新验证兼容性，不继承已发布镜像的真机验证结果。编译产物包含 `Image` 与构建记录；生成 `boot.img` 仍需下述原厂 boot 封装步骤。
 
-本地 Linux 构建同样使用最新 ReSukiSU：
+本地 Linux 构建默认使用 BakaSU。选择 Nova 时设置环境变量 `ROOT_VARIANT=nova`。
 
 ```sh
 python3 scripts/build.py --device oneplus-9r --os coloros
@@ -93,7 +93,8 @@ OxygenOS 9R 使用 `--os oxygenos --layout a/b` 及其独立固件信息。原�
 - [OnePlus SM8150 官方内核](https://github.com/OnePlusOSS/android_kernel_oneplus_sm8150)
 - [OnePlus SM8250 官方内核](https://github.com/OnePlusOSS/android_kernel_oneplus_sm8250)
 - [OnePlus SM8350 官方内核](https://github.com/OnePlusOSS/android_kernel_oneplus_sm8350)
-- [ReSukiSU](https://github.com/ReSukiSU/ReSukiSU)
+- [BakaSU](https://github.com/Baka-SU/BakaSU)
+- [SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova/tree/builtin-new)
 - [magiskboot](https://github.com/topjohnwu/Magisk)
 - [erofs-utils](https://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs-utils.git/)
 

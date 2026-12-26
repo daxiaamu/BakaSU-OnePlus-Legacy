@@ -3,6 +3,19 @@ import re
 import subprocess
 
 SHA = re.compile(r"[0-9a-f]{40}")
+NOVA_REPO = "SukiSU-Nova/SukiSU-Nova"
+NOVA_REF = "refs/heads/builtin-new"
+
+
+def resolve_nova():
+    result = subprocess.check_output(
+        ["git", "ls-remote", "--exit-code", "https://github.com/" + NOVA_REPO + ".git", NOVA_REF],
+        text=True, timeout=60)
+    commit, ref = result.strip().split("\t")
+    if ref != NOVA_REF or not SHA.fullmatch(commit):
+        raise ValueError("Invalid Nova branch response")
+    return ({"repository": NOVA_REPO, "commit": commit, "hook": "builtin-new"},
+            {"mode": "latest", "requested_ref": NOVA_REF, "resolved_ref": NOVA_REF})
 
 
 def branch_ref(value):
@@ -36,6 +49,14 @@ def resolve(source):
 def validate_manifest(manifest, source):
     actual = manifest.get("resukisu")
     selection = manifest.get("resukisu_selection")
+    if manifest.get("variant", "bakasu") not in ("bakasu", "nova"):
+        raise ValueError("Unknown root variant")
+    if manifest.get("variant") == "nova":
+        if (not isinstance(actual, dict) or not SHA.fullmatch(str(actual.get("commit")))
+                or actual.get("repository") != NOVA_REPO or actual.get("hook") != "builtin-new"
+                or selection != {"mode": "latest", "requested_ref": NOVA_REF, "resolved_ref": NOVA_REF}):
+            raise ValueError("Invalid Nova provenance")
+        return
     if selection is None:
         if actual != source:
             raise ValueError("Stale or unrecorded ReSukiSU source")

@@ -18,12 +18,12 @@
     },
     "device_verified": false,
     "artifact_revision": "v0.3.0",
-    "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073448900",
+    "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073448900",
     "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
     "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
     "archive": "oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip",
     "archive_sha256": "8e675ff414392a95e57482a006874c4a171e56899d03d30422a495efb4f6661f",
-    "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip"
+    "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip"
   },
   {
     "device": "oneplus-9rt",
@@ -44,11 +44,11 @@
     },
     "device_verified": false,
     "artifact_revision": "v0.3.0",
-    "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073451721",
+    "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073451721",
     "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
     "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
     "archive": "oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip",
     "archive_sha256": "dc02ea8c25fdb06c213a0c69ddce601c4029d18a8faf011f0600a377b7fdcb7e",
-    "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip"
+    "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip"
   }
 ]
