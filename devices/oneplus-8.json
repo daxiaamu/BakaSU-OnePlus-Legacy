@@ -78,8 +78,8 @@
     "distribution_status": "experimental",
     "module_signature_fix": "r2: stock trust preserved and all 41 original modules verified per OS",
     "kernel_runs": {
-      "coloros": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073412654",
-      "oxygenos": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073415734"
+      "coloros": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073412654",
+      "oxygenos": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073415734"
     }
   },
   "vendor": {
