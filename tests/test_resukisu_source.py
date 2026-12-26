@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-from resukisu_source import resolve, validate_manifest
+from resukisu_source import resolve, resolve_nova, validate_manifest
 
 
 class ReSukiSUSourceTests(unittest.TestCase):
@@ -19,6 +19,19 @@ class ReSukiSUSourceTests(unittest.TestCase):
         with patch("resukisu_source.subprocess.check_output", return_value=output):
             source, selection = resolve(self.source)
         return {"resukisu": source, "resukisu_selection": selection}
+
+    def test_nova_requires_official_legacy_branch_and_matching_variant(self):
+        output = "a" * 40 + "\trefs/heads/builtin-new\n"
+        with patch("resukisu_source.subprocess.check_output", return_value=output):
+            source, selection = resolve_nova()
+        manifest = {"variant": "nova", "resukisu": source, "resukisu_selection": selection}
+        validate_manifest(manifest, self.source)
+        for variant in ("bakasu", "unknown"):
+            with self.assertRaises(ValueError):
+                validate_manifest(dict(manifest, variant=variant), self.source)
+        selection["resolved_ref"] = "refs/heads/main"
+        with self.assertRaises(ValueError):
+            validate_manifest(manifest, self.source)
 
     def test_resolves_default_branch_and_preserves_baseline(self):
         manifest = self.latest()
