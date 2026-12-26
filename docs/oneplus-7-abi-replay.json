@@ -1,5 +1,5 @@
 {
-  "diagnostic_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43299118174",
+  "diagnostic_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43299118174",
   "kernel_source_commit": "180d787684d5965be5145bcfbf666ed427b4ea18",
   "method": "Replay actual exporting translation units with the matching source genksyms, restoring only stock identifiers. CRC values are computed, never substituted.",
   "replayed_exports": 86,
@@ -327,7 +327,7 @@
     }
   },
   "follow_up": {
-    "diagnostic_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43303055763",
+    "diagnostic_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43303055763",
     "method": "Actual namespace and motor compile graphs, plus display identifier and stock telemetry enum restoration replay. No CRC substitution. Complete Image checks recorded separately with each artifact.",
     "translation_units": {
       "drivers_gpu_drm_msm_dsi-staging_dsi_display": {
