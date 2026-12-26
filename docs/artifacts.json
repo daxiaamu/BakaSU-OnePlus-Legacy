@@ -1,16 +1,16 @@
 {
   "status": "v0.3.0 experimental; all 14 images untested on device",
-  "artifact_location": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/tag/v0.3.0",
+  "artifact_location": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.3.0",
   "kernel_builds": {
     "oneplus-8": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073412654",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073412654",
         "recipe_commit": "0ea666939296c69746f874859f3d23a1e9478c15",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073415734",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073415734",
         "recipe_commit": "0ea666939296c69746f874859f3d23a1e9478c15",
         "status": "completed",
         "conclusion": "success"
@@ -18,13 +18,13 @@
     },
     "oneplus-8-pro": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073418891",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073418891",
         "recipe_commit": "6dfb8eb6acbce008c0cab296b6e89a04ff06ddbe",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073421718",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073421718",
         "recipe_commit": "6dfb8eb6acbce008c0cab296b6e89a04ff06ddbe",
         "status": "completed",
         "conclusion": "success"
@@ -32,13 +32,13 @@
     },
     "oneplus-8t": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073424864",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073424864",
         "recipe_commit": "deb4f7808eb507dbc44fb040b9e1dcad4031fcee",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073427598",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073427598",
         "recipe_commit": "deb4f7808eb507dbc44fb040b9e1dcad4031fcee",
         "status": "completed",
         "conclusion": "success"
@@ -46,13 +46,13 @@
     },
     "oneplus-9r": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073431542",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073431542",
         "recipe_commit": "c3762e01add53b01b761c304d8f8fe50ecb921e1",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073434377",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073434377",
         "recipe_commit": "c3762e01add53b01b761c304d8f8fe50ecb921e1",
         "status": "completed",
         "conclusion": "success"
@@ -60,13 +60,13 @@
     },
     "oneplus-9": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073437213",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073437213",
         "recipe_commit": "40438ca7a3bb3993adfae604bc98253fc1693c1a",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073439805",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073439805",
         "recipe_commit": "40438ca7a3bb3993adfae604bc98253fc1693c1a",
         "status": "completed",
         "conclusion": "success"
@@ -74,13 +74,13 @@
     },
     "oneplus-9-pro": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073443275",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073443275",
         "recipe_commit": "126232c2fc4114d240c9cd8a43edad9f4de58de9",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073445890",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073445890",
         "recipe_commit": "126232c2fc4114d240c9cd8a43edad9f4de58de9",
         "status": "completed",
         "conclusion": "success"
@@ -88,13 +88,13 @@
     },
     "oneplus-9rt": {
       "coloros": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073448900",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073448900",
         "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
         "status": "completed",
         "conclusion": "success"
       },
       "oxygenos": {
-        "url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073451721",
+        "url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073451721",
         "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
         "status": "completed",
         "conclusion": "success"
@@ -290,12 +290,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073412654",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073412654",
       "recipe_commit": "0ea666939296c69746f874859f3d23a1e9478c15",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8-coloros-IN2010_13.1.0.190-CN01-v0.3.0.zip",
       "archive_sha256": "76ff74b28a1eb5954d2c275a772642bd7e37891b765a6ade1d595e34f04be947",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-coloros-IN2010_13.1.0.190-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-coloros-IN2010_13.1.0.190-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-8",
@@ -485,12 +485,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073415734",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073415734",
       "recipe_commit": "0ea666939296c69746f874859f3d23a1e9478c15",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8-oxygenos-IN2013_13.1.0.593-EX01-v0.3.0.zip",
       "archive_sha256": "9b5c38655c329448119eb68fe879dc5d9fc1b8a8b30a852418eb4162eefce553",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-oxygenos-IN2013_13.1.0.593-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-oxygenos-IN2013_13.1.0.593-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-8-pro",
@@ -680,12 +680,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073418891",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073418891",
       "recipe_commit": "6dfb8eb6acbce008c0cab296b6e89a04ff06ddbe",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8-pro-coloros-IN2020_13.1.0.190-CN01-v0.3.0.zip",
       "archive_sha256": "a307131704db50c49b3893ff1af8fa1a969a5680db2258bc2ba8392e54067181",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-pro-coloros-IN2020_13.1.0.190-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-pro-coloros-IN2020_13.1.0.190-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-8-pro",
@@ -875,12 +875,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073421718",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073421718",
       "recipe_commit": "6dfb8eb6acbce008c0cab296b6e89a04ff06ddbe",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8-pro-oxygenos-IN2023_13.1.0.591-EX01-v0.3.0.zip",
       "archive_sha256": "00e2cf8942be02235fbee648a79a7a78f83efc59b5f44b235e27f81e00f0f5c6",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-pro-oxygenos-IN2023_13.1.0.591-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8-pro-oxygenos-IN2023_13.1.0.591-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-8t",
@@ -1070,12 +1070,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073424864",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073424864",
       "recipe_commit": "deb4f7808eb507dbc44fb040b9e1dcad4031fcee",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8t-coloros-KB2000_14.0.0.602-CN01-v0.3.0.zip",
       "archive_sha256": "83c8fcb169dc60fbfcf34ece4035155c9e0720b18c08fc265898e9c0533cf96b",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8t-coloros-KB2000_14.0.0.602-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8t-coloros-KB2000_14.0.0.602-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-8t",
@@ -1265,12 +1265,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073427598",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073427598",
       "recipe_commit": "deb4f7808eb507dbc44fb040b9e1dcad4031fcee",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-8t-oxygenos-KB2001_14.0.0.1311-EX01-v0.3.0.zip",
       "archive_sha256": "c2a3d10abd7642bfd72d0aa16e110a6356b9d59163a819e0dbbacf3be0b57954",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8t-oxygenos-KB2001_14.0.0.1311-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-8t-oxygenos-KB2001_14.0.0.1311-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9r",
@@ -1460,12 +1460,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073431542",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073431542",
       "recipe_commit": "c3762e01add53b01b761c304d8f8fe50ecb921e1",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9r-coloros-LE2100_14.0.0.605-CN01-v0.3.0.zip",
       "archive_sha256": "2fbc560e29cb249f82a7a4413d6402b17dbd9cc3054f6267d6e458e69fe9acb5",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9r-coloros-LE2100_14.0.0.605-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9r-coloros-LE2100_14.0.0.605-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9r",
@@ -1655,12 +1655,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073434377",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073434377",
       "recipe_commit": "c3762e01add53b01b761c304d8f8fe50ecb921e1",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9r-oxygenos-LE2101_14.0.0.2401-EX01-v0.3.0.zip",
       "archive_sha256": "54287cf72177181ac6cb1533d2f01b6d0cc1e8c627c3f857621a02059b6967b9",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9r-oxygenos-LE2101_14.0.0.2401-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9r-oxygenos-LE2101_14.0.0.2401-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9",
@@ -1681,12 +1681,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073437213",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073437213",
       "recipe_commit": "40438ca7a3bb3993adfae604bc98253fc1693c1a",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9-coloros-LE2110_14.0.0.1901-CN01-v0.3.0.zip",
       "archive_sha256": "844ad52934e198672d89b94ff54703e3f3945e15085049e46f77949c244ce4ad",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-coloros-LE2110_14.0.0.1901-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-coloros-LE2110_14.0.0.1901-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9",
@@ -1707,12 +1707,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073439805",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073439805",
       "recipe_commit": "40438ca7a3bb3993adfae604bc98253fc1693c1a",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9-oxygenos-LE2111_14.0.0.1902-EX01-v0.3.0.zip",
       "archive_sha256": "9a112f0dd3defc96138b5214cbdc1eb56c45139109de35886a082c220d7c7858",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-oxygenos-LE2111_14.0.0.1902-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-oxygenos-LE2111_14.0.0.1902-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9-pro",
@@ -1733,12 +1733,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073443275",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073443275",
       "recipe_commit": "126232c2fc4114d240c9cd8a43edad9f4de58de9",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9-pro-coloros-LE2120_14.0.0.1901-CN01-v0.3.0.zip",
       "archive_sha256": "ede4407ed06bbcc396089867dc9984ec0c57c35f3eeb5b20b7fa7eaa9691a605",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-pro-coloros-LE2120_14.0.0.1901-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-pro-coloros-LE2120_14.0.0.1901-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9-pro",
@@ -1759,12 +1759,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073445890",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073445890",
       "recipe_commit": "126232c2fc4114d240c9cd8a43edad9f4de58de9",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9-pro-oxygenos-LE2121_14.0.0.1902-EX01-v0.3.0.zip",
       "archive_sha256": "d5a5bbb7962e37efd41e87667f66a5817cf39343c292c4332941c389a981af2d",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-pro-oxygenos-LE2121_14.0.0.1902-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9-pro-oxygenos-LE2121_14.0.0.1902-EX01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9rt",
@@ -1785,12 +1785,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073448900",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073448900",
       "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip",
       "archive_sha256": "8e675ff414392a95e57482a006874c4a171e56899d03d30422a495efb4f6661f",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-coloros-MT2110_14.0.0.2701-CN01-v0.3.0.zip"
     },
     {
       "device": "oneplus-9rt",
@@ -1811,12 +1811,12 @@
       },
       "device_verified": false,
       "artifact_revision": "v0.3.0",
-      "workflow_run": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/40073451721",
+      "workflow_run": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/40073451721",
       "recipe_commit": "96dca51aa382f53908c335c7b62d557eb374ab1c",
       "resukisu_commit": "39faf94a2d4a40d48093398bafcde649916edbc1",
       "archive": "oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip",
       "archive_sha256": "dc02ea8c25fdb06c213a0c69ddce601c4029d18a8faf011f0600a377b7fdcb7e",
-      "download_url": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip"
+      "download_url": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.3.0/oneplus-9rt-oxygenos-MT2111_14.0.0.2702-EX01-v0.3.0.zip"
     }
   ]
 }
