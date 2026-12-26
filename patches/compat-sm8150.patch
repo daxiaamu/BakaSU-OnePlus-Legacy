@@ -190,3 +190,20 @@ diff --git a/fs/namespace.c b/fs/namespace.c
  		.of_match_table = of_match_ptr(onc),
  	},
  };
+--- a/drivers/staging/android/ion/ion_heap.c
++++ b/drivers/staging/android/ion/ion_heap.c
+@@ -193,13 +193,7 @@
+ 	if (ion_heap_freelist_size(heap) == 0)
+ 		return 0;
+ 
+-#if defined(OPLUS_FEATURE_MEMLEAK_DETECT) && defined(CONFIG_DUMP_TASKS_MEM)
+-	if (buffer->tsk) {
+-		atomic64_sub(buffer->size, &buffer->tsk->ions);
+-		put_task_struct(buffer->tsk);
+-		buffer->tsk = NULL;
+-	}
+-#endif
++	/* ion_buffer_destroy() accounts for each dequeued buffer. */
+ 	spin_lock(&heap->free_lock);
+ 	if (size == 0)
+ 		size = heap->free_list_size;
