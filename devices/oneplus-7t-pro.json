@@ -79,8 +79,8 @@
     "boot_packaged": true,
     "distribution_status": "experimental",
     "kernel_runs": {
-      "coloros": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304168702",
-      "oxygenos": "https://github.com/daxiaamu/ReSukiSU-OnePlus-Legacy/actions/runs/43304178581"
+      "coloros": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304168702",
+      "oxygenos": "https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/actions/runs/43304178581"
     },
     "validation": "Both OS images: all 11964 exports, all 32 stock modules and signing trust verified; boot repack components checked. No device test."
   }
