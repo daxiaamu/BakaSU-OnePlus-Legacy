@@ -1,14 +1,14 @@
 # BakaSU OnePlus Legacy
 
-下载：[v0.4.0 · 7 系列实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.4.0)，包含一加 7、7 Pro、7T、7T Pro 的 8 个系统包、官方管理器 APK 和 SHA-256 校验表。
+**[下载 v0.5.0 正式版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.5.0)** · 11 款机型、ColorOS / OxygenOS、BakaSU / SukiSU-Nova，共 44 份镜像。按下表核对机型和完整系统版本，选择一种方案，解压 ZIP 得到 `boot.img`。
 
-一加 8 / 8 Pro / 8T / 9R / 9 / 9 Pro / 9RT 的 14 个系统包继续使用 [v0.3.0 实验版](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.3.0)。
+一加 7、7 Pro、7T、7T Pro 的两个方案均已修复 ION 内存回收时的空指针访问，并恢复原厂 NFC 芯片识别。旧版 v0.4.0 不含这两项修复。8T 的 Nova 构建已补齐原厂网络接口兼容补丁。
 
 为一加 7、7 Pro、7T、7T Pro、8、8 Pro、8T、9R、9、9 Pro、9RT 提供 BakaSU 和 SukiSU-Nova 两种构建选项，产物为 **boot.img**。项目面向 non-GKI / 早期 GKI 1.0 平台，使用各机型官方源码和对应末版系统的原厂 boot，不能套用通用 GKI 2.0 镜像。
 
-**v0.3.0 的 14 份镜像均由 GitHub Actions 构建，已完成静态兼容检查和封装复查，尚未真机验证。** v0.3.0 使用上游提交 `39faf94a2d4a40d48093398bafcde649916edbc1`，保留 `daxiaamu` 后缀、S3908 单击手势修复和原厂模块签名信任。ColorOS 为主，OxygenOS 为辅，请严格匹配下表的完整系统版本。
+本版经过静态兼容性检查及封装复查，尚未完成全机型实测。请先备份原厂 boot。9R 的 ColorOS 为 A-only，OxygenOS 为 A/B，两者不可混刷。各镜像的源码、构建和校验记录见 [v0.5.0 构建清单](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/download/v0.5.0/build-provenance.json)。
 
-ReSukiSU 上游已迁移至 [Baka-SU/BakaSU](https://github.com/Baka-SU/BakaSU)，v0.4.0 管理器为 v4.2.0-rc3（35259），v0.3.0 为 v4.2.0-rc3（35237）。随包管理器来自同一提交的官方 Actions，包名仍为 `com.resukisu.resukisu`。继续使用 Manual Hook，未集成 SUSFS。
+管理器请与镜像对应。BakaSU 使用 [官方 Actions ARM64 v1.0.0（35353）](https://github.com/Baka-SU/BakaSU/actions/runs/51916724429)，SukiSU-Nova 使用 [官方 ARM64 v3.0.0（35000）](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0)。两个 APK 均随 Release 提供。
 
 9R ColorOS 的临时启动实测属于旧版 [v0.1.0-r2](https://github.com/daxiaamu/BakaSU-OnePlus-Legacy/releases/tag/v0.1.0-r2)，不能作为后续版本已验证的依据。
 
@@ -40,7 +40,7 @@ S3908 息屏单击手势修复已收录于 v0.2.0，范围与验证说明见 [�
 
 ## 成品与验证范围
 
-每个成品目录包含 `boot.img`、`build.json`、`SHA256SUMS`；另有按机型和完整版本命名的 ZIP。镜像保存在本地 `out/`，不写入 Git 历史。校验值与构建记录见 [v0.3.0 成品记录](docs/artifacts.json) 和 [7 系列成品记录](docs/oneplus-7-artifacts.json)。
+每个成品目录包含 `boot.img`、`build.json`、`SHA256SUMS`；另有按机型和完整版本命名的 ZIP。镜像保存在本地 `out/`，不写入 Git 历史。旧版校验值与构建记录见 [v0.3.0 成品记录](docs/artifacts.json) 和 [7 系列成品记录](docs/oneplus-7-artifacts.json)。
 
 - 7 / 7 Pro / 7T / 7T Pro：每套系统的 11,964 个原厂导出接口名称与 CRC 全部匹配，32 个原厂 vendor、odm 模块的依赖和 PKCS#7 签名检查通过，保留强制签名校验，未增加 ABI 差异豁免。
 - 9 / 9 Pro：13,797 个原厂内核导出接口名称与 CRC 全部匹配，保留原厂 CFI 配置，验证协议初始化回调的 CFI 签名。
@@ -55,7 +55,7 @@ S3908 息屏单击手势修复已收录于 v0.2.0，范围与验证说明见 [�
 
 `main` 维护共用脚本与所有机型配置。机型分支的 `device.json` 选择构建目标；GitHub Actions 拒绝分支与机型不一致的请求。7 / 7 Pro / 7T / 7T Pro 使用 4.14.180，8 系列 / 9R 使用 4.19.157，9 / 9 Pro / 9RT 使用 5.4.254。上游源码、Root 方案、补丁与工具链均记录版本或校验和。
 
-在 **Actions → Build BakaSU or SukiSU-Nova → Run workflow** 选择机型分支、系统和 `variant`。默认 `bakasu` 跟随 BakaSU 默认分支，`nova` 跟随 [SukiSU-Nova 的 builtin-new 分支](https://github.com/SukiSU-Nova/SukiSU-Nova/tree/builtin-new)。每次构建解析最新提交并记录完整 SHA。Nova 为实验选项，需使用官方 Nova 管理器。现有 v0.3.0 和 v0.4.0 下载包均为 BakaSU 系列，其他机型的 Nova 兼容性仍待逐一验证。
+在 **Actions → Build BakaSU or SukiSU-Nova → Run workflow** 选择机型分支、系统和 `variant`。默认 `bakasu` 跟随 BakaSU 默认分支，`nova` 跟随 [SukiSU-Nova 的 builtin-new 分支](https://github.com/SukiSU-Nova/SukiSU-Nova/tree/builtin-new)。每次构建解析最新提交并记录完整 SHA。Nova 请使用官方 Nova 管理器。
 
 新构建的内核版本在原厂版本字符串后追加 `-daxiaamu`，例如 `4.19.157-perf+-daxiaamu`。Actions 摘要和 `build.json` 会记录完整版本；原厂模块的 CRC 和签名检查仍然保留。
 
