@@ -83,7 +83,14 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
         else:
             shutil.copyfile(item, target)
     patch = ROOT / "patches" / (PATCHES[name] + ".patch")
+    nova_network_patch = None
     if nova:
+        if name == "oneplus-8t":
+            # op8t.patch also restores the stock negative_advice ABI.
+            nova_network_patch = sha256(patch)
+            paths = ("--include=include/net/*", "--include=net/*")
+            run("git", "apply", "--check", *paths, patch, cwd=source)
+            run("git", "apply", *paths, patch, cwd=source)
         patch = ROOT / "configs/nova.config"
     else:
         run("git", "apply", "--check", patch, cwd=source)
@@ -301,6 +308,7 @@ def build(name, config=None, rom='coloros', diagnostics_only=False):
     save(dest / "build.json", {"variant": variant, "device": name, "os": rom, "firmware": firmware["build_id"], "kernel_release": actual_release, "stock_kernel_release": stock_release, "kernel_release_suffix": SUFFIX, "kernel": data["kernel"], "resukisu": data["resukisu"], "resukisu_selection": resukisu_selection,
         "compat_patch_sha256": sha256(compat_patch) if compat_patch.exists() else None, "stock_abi_header_sha256": sha256(stock_abi_header) if stock_abi_header else None, "vendor_patch_sha256": sha256(vendor_patch) if vendor_patch.exists() else None, "vendor": data["vendor"], "patch_sha256": sha256(patch), "image_sha256": sha256(image), "compiler": compiler, "compiler_lock": compiler_lock, "stock_protocol": protocol, "linker": subprocess.check_output([linker, "--version"], text=True).splitlines()[0], "native_features": native_features,
         "module_trust": module_trust, "config_sha256": sha256(output / ".config"), "stock_config_supplied": stock_config, "config_translations": translations,
+        "nova_network_patch_sha256": nova_network_patch,
         "linker_lock": linker_lock, "github_actions": actions, "compile_verified": True, "device_verified": False})
     verify_embedded(firmware, dest)
     print("Compile complete; boot packaging and on-device checks remain.")
